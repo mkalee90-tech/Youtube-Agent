@@ -16,7 +16,7 @@ except:
     api_key = MY_SECRET_KEY
 
 genai.configure(api_key=api_key)
-model = genai.GenerativeModel('gemini-1.5-flash')
+model = genai.GenerativeModel('gemini-pro')
 
 # --- PAGE SETUP ---
 st.set_page_config(page_title="Ultra YouTube Studio", page_icon="🌙", layout="wide")
@@ -175,3 +175,4 @@ if st.session_state.generated['script']:
     st.divider()
     full_data = f"TOPIC: {final_title}\n\nSCRIPT:\n{st.session_state.generated['script']}\n\nSEO:\n{st.session_state.generated['desc']}"
     st.download_button("📥 Download File", full_data, file_name="project.txt")
+
